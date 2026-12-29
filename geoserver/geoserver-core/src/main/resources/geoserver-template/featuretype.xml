@@ -1,0 +1,33 @@
+<featureType>
+    <id>${resourceId}</id>
+    <name>${name}</name>
+    <nativeName>${nativeName}</nativeName>
+    <namespace>
+        <id>${namespaceId}</id>
+    </namespace>
+    <title>${name}</title>
+    <keywords>
+        <string>features</string>
+        <string>${name}</string>
+    </keywords>
+    <srs>${srs}</srs>
+    <nativeBoundingBox>
+        <minx>${minX}</minx>
+        <maxx>${maxX}</maxx>
+        <miny>${minY}</miny>
+        <maxy>${maxY}</maxy>
+        <crs>${srs}</crs>
+    </nativeBoundingBox>
+    <latLonBoundingBox>
+        <minx>${minX}</minx>
+        <maxx>${maxX}</maxx>
+        <miny>${minY}</miny>
+        <maxy>${maxY}</maxy>
+        <crs>${srs}</crs>
+    </latLonBoundingBox>
+    <projectionPolicy>FORCE_DECLARED</projectionPolicy>
+    <enabled>true</enabled>
+    <store class="dataStore">
+        <id>${dataStoreId}</id>
+    </store>
+</featureType>

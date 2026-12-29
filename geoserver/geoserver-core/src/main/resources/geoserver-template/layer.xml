@@ -1,0 +1,11 @@
+<layer>
+    <name>${name}</name>
+    <id>${layerId}</id>
+    <type>${type}</type>
+    <defaultStyle>
+        <id>${styleId}</id>
+    </defaultStyle>
+    <resource class="${resourceClass}">
+        <id>${resourceId}</id>
+    </resource>
+</layer>

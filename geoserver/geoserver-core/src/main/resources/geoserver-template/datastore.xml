@@ -1,0 +1,16 @@
+<dataStore>
+    <id>${dataStoreId}</id>
+    <name>${dataStoreName}</name>
+    <type>Shapefile</type>
+    <enabled>true</enabled>
+    <workspace>
+        <id>${workspaceId}</id>
+    </workspace>
+    <connectionParameters>
+        <entry key="charset">GBK</entry>
+        <entry key="filetype">shapefile</entry>
+        <entry key="namespace">${namespace}</entry>
+        <entry key="url">file:${shpDir}</entry>
+    </connectionParameters>
+    <__default>false</__default>
+</dataStore>

@@ -1,0 +1,15 @@
+<dataStore>
+    <id>${storeId}</id>
+    <name>${storeName}</name>
+    <type>Shapefile</type>
+    <enabled>true</enabled>
+    <workspace>
+        <id>${workspaceId}</id>
+    </workspace>
+    <connectionParameters>
+        <entry key="charset">GBK</entry>
+        <entry key="filetype">shapefile</entry>
+        <entry key="url">file:${fileDir}</entry>
+    </connectionParameters>
+    <__default>false</__default>
+</dataStore>

@@ -1,0 +1,29 @@
+<coverage>
+  <id>${resourceId}</id>
+  <name>${name}</name>
+  <nativeName>${name}</nativeName>
+  <namespace>
+    <id>${namespaceId}</id>
+  </namespace>
+  <title>${name}</title>
+  <srs>${srs}</srs>
+  <nativeBoundingBox>
+    <minx>${minX}</minx>
+    <maxx>${maxX}</maxx>
+    <miny>${minY}</miny>
+    <maxy>${maxY}</maxy>
+  </nativeBoundingBox>
+  <latLonBoundingBox>
+    <minx>${minX}</minx>
+    <maxx>${maxX}</maxx>
+    <miny>${minY}</miny>
+    <maxy>${maxY}</maxy>
+    <crs>${srs}</crs>
+  </latLonBoundingBox>
+  <projectionPolicy>FORCE_DECLARED</projectionPolicy>
+  <enabled>true</enabled>
+  <store class="coverageStore">
+    <id>${storeId}</id>
+  </store>
+  <nativeFormat>GeoTIFF</nativeFormat>
+</coverage>

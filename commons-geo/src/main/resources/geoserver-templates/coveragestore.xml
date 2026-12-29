@@ -1,0 +1,11 @@
+<coverageStore>
+  <id>${storeId}</id>
+  <name>${storeName}</name>
+  <type>GeoTIFF</type>
+  <enabled>true</enabled>
+  <workspace>
+    <id>${workspaceId}</id>
+  </workspace>
+  <__default>false</__default>
+  <url>file:${fileDir}</url>
+</coverageStore>
